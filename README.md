@@ -5,6 +5,16 @@ An independent, hands-on cybersecurity home lab documenting network reconnaissan
 **Project period:** November 2026  
 **Scope:** Two personally controlled virtual machines on a private internal network.
 
+## Technical Documentation
+
+- [Lab Setup](documentation/lab-setup.md) — Virtual environment and network configuration.
+- [Network Reconnaissance](documentation/network-reconnaissance.md) — Network discovery and service enumeration.
+- [Security Assessment](documentation/security-assessment.md) — Baseline security findings and risk analysis.
+- [System Hardening](documentation/system-hardening.md) — UFW, SSH and Apache security configuration.
+- [Security Log Analysis](documentation/security-log-analysis.md) — Security event analysis and interpretation.
+- [Final Verification](documentation/final-verification.md) — Post-hardening security validation.
+- [Before & After Security Analysis](documentation/before-after-security-analysis.md) — Comparative security findings and mitigation effectiveness.
+
 ## Objectives
 
 - Build an isolated virtual laboratory with static IPv4 addressing.
